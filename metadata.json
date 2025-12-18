@@ -1,0 +1,5 @@
+{
+  "name": "MedAI: Personalized Health Companion",
+  "description": "An AI-driven medical recommendation system that analyzes user-reported symptoms to provide personalized health advice, lifestyle suggestions, and potential condition insights using Gemini.",
+  "requestFramePermissions": []
+}
